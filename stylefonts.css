@@ -1,0 +1,53 @@
+@font-face {
+    font-family: 'CeraPro-Thin';
+    src: local('CeraPro-Thin'),
+    url('./fonts/CeraPro-Thin.woff') format('woff'),
+    url('./fonts/CeraPro-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CeraPro-Bold';
+    src: local('CeraPro-Bold'),
+    url('./fonts/CeraPro-Bold.woff') format('woff'),
+    url('./fonts/CeraPro-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CeraPro-Black';
+    src: local('CeraPro-Black'),
+    url('./fonts/CeraPro-Black.woff') format('woff'),
+    url('./fonts/CeraPro-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CeraPro-Regular';
+    src: local('CeraPro-Regular'),
+    url('./fonts/CeraPro-Regular.woff') format('woff'),
+    url('./fonts/CeraPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CeraPro-Light';
+    src: local('CeraPro-Light'),
+    url('./fonts/CeraPro-Light.woff') format('woff'),
+    url('./fonts/CeraPro-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CeraPro-Medium';
+    src: local('CeraPro-Medium'),
+    url('./fonts/CeraPro-Medium.woff') format('woff'),
+    url('./fonts/CeraPro-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
