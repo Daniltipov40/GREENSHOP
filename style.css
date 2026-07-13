@@ -34,6 +34,9 @@
 
 
         li a {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
             font-size: 18px;
             color: #3D3D3D;
             transition: 0.3s ease;
@@ -44,6 +47,48 @@
                 transform: scale(1.1);
             }
         }
+    }
+
+    .humbmine {
+        position: absolute;
+        display: none;
+        width: 188px;
+        top: 22px;
+        padding-top: 15px;
+        left: 100px;
+
+
+        li {
+            background-color: #EDF6EE;
+            padding: 7px 14px 8px;
+
+            &:hover {
+                background-color: #1A712A;
+
+                span {
+                    transform: rotate(180deg);
+                }
+            }
+            a:hover {
+                color: white;
+                font-family: 'CeraPro-Bold';
+            }
+        }
+        a {
+            font-family: 'CeraPro-Regular';
+        }
+    }
+
+
+    .humbmine.second {
+        top: -5px;
+        left: 100%;
+        width: 178px;
+        padding-left: 2px;
+    }
+
+    > ul > li:hover > .humbmine, > ul > li:hover > .humbmine > li:hover .humbmine {
+        display: block;
     }
 }
 
