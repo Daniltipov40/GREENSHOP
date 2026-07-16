@@ -1,513 +1,702 @@
 @import "./stylefonts.css";
 
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    text-decoration: none;
-    list-style: none;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
 }
 
 .container {
-    display: flex;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 30px;
-    justify-content: space-between;
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+  justify-content: space-between;
 }
 
 .logo img {
-    width: 150px;
+  width: 150px;
 }
 
 .menu {
+  display: flex;
+  ul {
     display: flex;
-    ul {
-        display: flex;
-        list-style: none;
-        gap: 50px;
-        margin: 5px auto;
-        transition: 0.3s ease;
-        &:hover {
-            transform: scale(1.1);
-        }
-
-
-        li a {
-            display: flex;
-            justify-content: space-between;
-            position: relative;
-            font-size: 18px;
-            color: #3D3D3D;
-            transition: 0.3s ease;
-            font-family: 'CeraPro-Regular';
-
-            &:hover {
-                color: green;
-                transform: scale(1.1);
-            }
-        }
+    list-style: none;
+    gap: 50px;
+    margin: 5px auto;
+    transition: 0.3s ease;
+    &:hover {
+      transform: scale(1.1);
     }
 
-    .humbmine {
-        position: absolute;
-        display: none;
-        width: 188px;
-        top: 22px;
-        padding-top: 15px;
-        left: 100px;
+    li a {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      font-size: 18px;
+      color: #3d3d3d;
+      transition: 0.3s ease;
+      font-family: "CeraPro-Regular";
 
+      &:hover {
+        color: green;
+        transform: scale(1.1);
+      }
+    }
+  }
 
-        li {
-            background-color: #EDF6EE;
-            padding: 7px 14px 8px;
+  .humbmine {
+    position: absolute;
+    display: none;
+    width: 188px;
+    top: 22px;
+    padding-top: 15px;
+    left: 100px;
 
-            &:hover {
-                background-color: #1A712A;
+    li {
+      background-color: #edf6ee;
+      padding: 7px 14px 8px;
 
-                span {
-                    transform: rotate(180deg);
-                }
-            }
-            a:hover {
-                color: white;
-                font-family: 'CeraPro-Bold';
-            }
+      &:hover {
+        background-color: #1a712a;
+
+        span {
+          transform: rotate(180deg);
         }
-        a {
-            font-family: 'CeraPro-Regular';
-        }
+      }
+      a:hover {
+        color: white;
+        font-family: "CeraPro-Bold";
+      }
     }
-
-
-    .humbmine.second {
-        top: -5px;
-        left: 100%;
-        width: 178px;
-        padding-left: 2px;
+    a {
+      font-family: "CeraPro-Regular";
     }
+  }
 
-    > ul > li:hover > .humbmine, > ul > li:hover > .humbmine > li:hover .humbmine {
-        display: block;
-    }
+  .humbmine.second {
+    top: -5px;
+    left: 100%;
+    width: 178px;
+    padding-left: 2px;
+  }
+
+  > ul > li:hover > .humbmine,
+  > ul > li:hover > .humbmine > li:hover .humbmine {
+    display: block;
+  }
 }
 
 .lgn {
-    display: flex;
-    background-color: #46A358;
-    justify-content: center;
-    align-items: center;
-    width: 100px;
-    height: 35px;
-    border-radius: 10px;
-    background-image: url("img/Logout.png");
-    background-repeat: no-repeat;
-    background-size: 20px;
-    background-position: calc(4px + 6px) ;
-    transition: 0.3s ease;
-    &:hover{
-        transform: scale(1.1);
-
-    }
-    a {
-        font-family: 'CeraPro-Medium';
-        font-size: 16px;
-        color: white;
-    }
+  display: flex;
+  background-color: #46a358;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  background-image: url("img/Logout.png");
+  background-repeat: no-repeat;
+  background-size: 20px;
+  background-position: calc(4px + 6px);
+  transition: 0.3s ease;
+  &:hover {
+    transform: scale(1.1);
+  }
+  a {
+    font-family: "CeraPro-Medium";
+    font-size: 16px;
+    color: white;
+  }
 }
 
 .coonttainer {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 .text-wlc {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    margin-left: 100px;
-    padding: 100px;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 100px;
+  padding: 100px;
+  gap: 5px;
 
-    h2 {
-        color:#3D3D3D;
-        font-size: 14px;
-        line-height: 16px;
-        font-family: 'CeraPro-Light';
+  h2 {
+    color: #3d3d3d;
+    font-size: 14px;
+    line-height: 16px;
+    font-family: "CeraPro-Light";
+  }
+
+  h1 {
+    color: #3d3d3d;
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 70px;
+    font-family: "CeraPro-Black";
+
+    span {
+      color: #46a358;
     }
-
-    h1 {
-        color: #3D3D3D;
-        font-size: 70px;
-        font-weight: 900;
-        line-height: 70px;
-        font-family: 'CeraPro-Black';
-
-        span {
-            color: #46A358;
-        }
-    }
+  }
 }
 
 .lucky {
-    position: static;
+  position: static;
 
-    img {
-        width: 507px;
-        height: 450px;
-        margin-right: 100px;
-    }
+  img {
+    width: 507px;
+    height: 450px;
+    margin-right: 100px;
+  }
 }
 
 p {
-    color: #727272;
-    font-size: 14px;
-    line-height: 24px;
-    font-family: 'CeraPro-Regular';
-
+  color: #727272;
+  font-size: 14px;
+  line-height: 24px;
+  font-family: "CeraPro-Regular";
 }
 
 .btn-shop {
-    display: flex;
-    margin-top: 30px;
-    background-color: #46A358;
-    width: 140px;
-    height: 45px;
-    border-radius: 6px;
-    justify-content: center;
-    align-items: center;
-    transition: 0.3s ease;
-    &:hover {
-        transform: scale(1.1);
-    }
+  display: flex;
+  margin-top: 30px;
+  background-color: #46a358;
+  width: 140px;
+  height: 45px;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+  &:hover {
+    transform: scale(1.1);
+  }
 
-    a {
-        color: white;
-        font-size: 16px;
-        font-family: 'CeraPro-Bold';
-        line-height: 20px;
-    }
+  a {
+    color: white;
+    font-size: 16px;
+    font-family: "CeraPro-Bold";
+    line-height: 20px;
+  }
 }
 
 .containerlot {
-    max-width: 1200px;
-    justify-content: space-between;
-    margin: 141px auto;
+  max-width: 1200px;
+  justify-content: space-between;
+  margin: 141px auto;
 }
 
 .navbar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #3D3D3D;
-    font-size: 20px;
-    gap: 32px;
-    margin-right: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3d3d3d;
+  font-size: 20px;
+  gap: 32px;
+  margin-right: 250px;
 
-    p {
-        position: absolute;
-        right: 30px;
-        margin-top: 5px;
-        font-family: 'CeraPro-Medium';
-    }
-    a {
-        color: #3D3D3D;
-        transition: 0.3s ease;
-        font-family: 'CeraPro-Regular';
+  p {
+    position: absolute;
+    right: 30px;
+    margin-top: 5px;
+    font-family: "CeraPro-Medium";
+  }
+  a {
+    color: #3d3d3d;
+    transition: 0.3s ease;
+    font-family: "CeraPro-Regular";
 
-        &:hover {
-            transform: translateX(-10px);
-            color: #46A358;
-            border-bottom: 2px solid #46A358;
-            width: 65px;
-            height: 0;
-        }
+    &:hover {
+      transform: translateX(-10px);
+      color: #46a358;
+      border-bottom: 2px solid #46a358;
+      width: 65px;
+      height: 0;
     }
+  }
 }
 
 .categories {
-    display: flex;
-    flex-direction: column;
-    width: 310px;
-    gap: 20px;
-    font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 310px;
+  gap: 20px;
+  font-size: 20px;
 
-    h3 {
-        font-size: 25px;
-        color: #3D3D3D;
-        font-family: 'CeraPro-Bold';
-    }
+  h3 {
+    font-size: 25px;
+    color: #3d3d3d;
+    font-family: "CeraPro-Bold";
+  }
 
-    a {
-        color: #3D3D3D;
-        transition: 0.3s ease;
-        font-family: 'CeraPro-Regular';
-        &:hover {
-            transform: translateX(10px);
-            color: #46A358;
-        }
+  a {
+    color: #3d3d3d;
+    transition: 0.3s ease;
+    font-family: "CeraPro-Regular";
+    &:hover {
+      transform: translateX(10px);
+      color: #46a358;
     }
+  }
 }
 
 .container-shop {
-    max-width: 840px;
-    margin: -366px auto;
-    margin-left: 300px;
+  max-width: 840px;
+  margin: -366px auto;
+  margin-left: 300px;
 }
 
-.cards, .icon {
-    display: inline-block;
-    position: relative;
-    width: 258px;
-    height: 350px;
+.cards,
+.icon {
+  display: inline-block;
+  position: relative;
+  width: 258px;
+  height: 350px;
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+    border-top: 2px solid #46a358;
+  }
+
+  .icon {
+    display: flex;
+    position: absolute;
+    left: 70px;
+    gap: 20px;
+    bottom: 17px;
+    cursor: pointer;
     border: 2px solid transparent;
     transition: 0.3s ease;
+    opacity: 0;
 
     &:hover {
-        transform: scale(1.1);
-        border-top: 2px solid #46A358;
+      opacity: 1;
     }
-
-    .icon {
-        display: flex;
-        position: absolute;
-        left: 70px;
-        gap: 20px;
-        bottom: 17px;
-        cursor: pointer;
-        border: 2px solid transparent;
-        transition: 0.3s ease;
-        opacity: 0;
-
-        &:hover {
-            opacity: 1;
-        }
-
-        img {
-            width: 20px;
-            height: 20px;
-        }
-
-    }
-
-
 
     img {
-        position: relative;
-        width: 250px;
-        height: 284px;
+      width: 20px;
+      height: 20px;
     }
+  }
 
-    p {
-        color: #3D3D3D;
-        font-family: 'CeraPro-Regular';
-        font-size: 16px;
-        color: #3D3D3D;
-    }
+  img {
+    position: relative;
+    width: 250px;
+    height: 284px;
+  }
 
-    span {
-        font-family: 'CeraPro-Bold';
-        font-size: 18px;
-        color: #46A358;
-    }
+  p {
+    color: #3d3d3d;
+    font-family: "CeraPro-Regular";
+    font-size: 16px;
+    color: #3d3d3d;
+  }
+
+  span {
+    font-family: "CeraPro-Bold";
+    font-size: 18px;
+    color: #46a358;
+  }
 }
 
 .supersale {
-    display: flex;
-    margin-left: -106px;
+  display: flex;
+  margin-left: -106px;
 
-    img {
-        width: 370px;
-        height: 470px;
-        margin-top: -134px;
-    }
+  img {
+    width: 370px;
+    height: 470px;
+    margin-top: -134px;
+  }
 }
 
 .number {
-    display: flex;
-    justify-content: flex-end;
-    margin-right: 300px;
-    cursor: pointer;
-    p {
-        border: 2px solid #E5E5E5;
-        width: 35px;
-        height: 35px;
-        align-content: center;
-        text-align: center;
-        border-radius: 4px;
-        font-size: 18px;
-        transition: 0.2s ease;
-        font-family: 'CeraPro-Bold';
-        &:hover {
-            background-color: #46A358;
-            color: white;
-            transform: scale(1.05);
-        }
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 300px;
+  cursor: pointer;
+  p {
+    border: 2px solid #e5e5e5;
+    width: 35px;
+    height: 35px;
+    align-content: center;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 18px;
+    transition: 0.2s ease;
+    font-family: "CeraPro-Bold";
+    &:hover {
+      background-color: #46a358;
+      color: white;
+      transform: scale(1.05);
     }
+  }
 }
 
-
 .container-flexbox {
-    display: flex;
-    max-width: 1202px;
-    margin: 69px auto;
-    justify-content: space-between;
+  display: flex;
+  max-width: 1202px;
+  margin: 69px auto;
+  justify-content: space-between;
 }
 
 .card {
-    display: flex;
-    width: 586px;
-    height: 302px;
-    transition: 0.3s ease;
+  display: flex;
+  width: 586px;
+  height: 302px;
+  transition: 0.3s ease;
 
-    img {
-        width: 287px;
-        height: 292px;
-    }
+  img {
+    width: 287px;
+    height: 292px;
+  }
 }
 
 .flex-direct {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
 
-    h2 {
-        font-size: 24px;
-        line-height: 24px;
-        color: #3D3D3D;
-        text-align: right;
-        font-family: 'CeraPro-Bold';
+  h2 {
+    font-size: 24px;
+    line-height: 24px;
+    color: #3d3d3d;
+    text-align: right;
+    font-family: "CeraPro-Bold";
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 24px;
+    text-align: right;
+    color: #727272;
+    font-family: "CeraPro-Regular";
+  }
+
+  a {
+    font-size: 14px;
+    width: 140px;
+    height: 40px;
+    border: 2px solid #46a358;
+    border-radius: 10px;
+    color: #46a358;
+    text-align: center;
+    align-content: center;
+    transition: 0.3s ease;
+    font-family: "CeraPro-Bold";
+
+    &:hover {
+      color: #ffffff;
+      background-color: #46a358;
+      transform: scale(1.1);
     }
-
-    p {
-        font-size: 14px;
-        line-height: 24px;
-        text-align: right;
-        color: #727272;
-        font-family: 'CeraPro-Regular';
-    }
-
-    a {
-        font-size: 14px;
-        width: 140px;
-        height: 40px;
-        border: 2px solid #46A358;
-        border-radius: 10px;
-        color: #46A358;
-        text-align: center;
-        align-content: center;
-        transition: 0.3s ease;
-        font-family: 'CeraPro-Bold';
-
-        &:hover {
-            color: #FFFFFF;
-            background-color: #46A358;
-            transform: scale(1.1);
-        }
-    }
+  }
 }
 
 .text-blog {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
 }
 
-
 .blog-container {
-    display: flex;
-    max-width: 1202px;
-    margin: 40px auto;
-    justify-content: center;
+  display: flex;
+  max-width: 1202px;
+  margin: 40px auto;
+  justify-content: center;
 }
 
 .blogs-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 268px;
+  height: 362px;
+  margin-left: inherit;
+
+  img {
     width: 268px;
-    height: 362px;
-    margin-left: inherit;
+    height: 195px;
+  }
 
-    img {
-        width: 268px;
-        height: 195px;
+  h3 {
+    color: #3d3d3d;
+    font-size: 27px;
+    line-height: 26px;
+    font-family: "CeraPro-Bold";
+  }
+
+  .public {
+    font-size: 14px;
+    color: #46a358;
+    font-family: "CeraPro-Medium";
+  }
+
+  p {
+    color: #727272;
+    font-size: 14px;
+    line-height: 22px;
+    text-align: justify;
+    font-family: "CeraPro-Regular";
+  }
+
+  a {
+    color: #3d3d3d;
+    font-size: 14px;
+    line-height: 16px;
+    margin-right: auto;
+    transition: 0.3s ease;
+    font-family: "CeraPro-Bold";
+
+    &:hover {
+      transform: scale(1.1);
+      color: #46a358;
     }
-
-    h3 {
-        color: #3D3D3D;
-        font-size: 27px;
-        line-height: 26px;
-        font-family: 'CeraPro-Bold';
-    }
-
-    .public {
-        font-size: 14px;
-        color: #46A358;
-        font-family: 'CeraPro-Medium';
-    }
-
-
-    p {
-        color: #727272;
-        font-size: 14px;
-        line-height: 22px;
-        text-align: justify;
-        font-family: 'CeraPro-Regular';
-    }
-
-    a {
-        color: #3D3D3D;
-        font-size: 14px;
-        line-height: 16px;
-        margin-right: auto;
-        transition: 0.3s ease;
-        font-family: 'CeraPro-Bold';
-
-        &:hover {
-            transform: scale(1.1);
-            color: #46A358;
-        }
-    }
+  }
 }
 
 .text-center {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 
-    h1 {
-        color: #3D3D3D;
-        font-size: 30px;
-        font-family: 'CeraPro-Bold';
-    }
+  h1 {
+    color: #3d3d3d;
+    font-size: 30px;
+    font-family: "CeraPro-Bold";
+  }
 
-    p {
-        color: #727272;
-        font-size: 14px;
-        line-height: 24px;
-        font-family: 'CeraPro-Regular';
-    }
+  p {
+    color: #727272;
+    font-size: 14px;
+    line-height: 24px;
+    font-family: "CeraPro-Regular";
+  }
 }
 
 .skidka {
-    position: relative;
-    bottom: 271px;
-    background-color: #46A358;
-    width: 80px;
-    height: 29px;
-    text-align: center;
+  position: relative;
+  bottom: 271px;
+  background-color: #46a358;
+  width: 80px;
+  height: 29px;
+  text-align: center;
 
-    p {
-        color: #FFFFFF;
-        font-family: 'CeraPro-Bold';
-        font-size: 16px;
-        opacity: 1;
+  p {
+    color: #ffffff;
+    font-family: "CeraPro-Bold";
+    font-size: 16px;
+    opacity: 1;
+  }
+}
+
+
+.svg-picture {
+    display: flex;
+    width: 1140px;
+    margin: 91px auto;
+    gap: 62px;
+    background-color: #FBFBFB;
+}
+
+.cards-svg {
+  width: 204px;
+  height: 202px;
+  h3 {
+    color: #3D3D3D;
+    font-family: "CeraPro-Medium";
+    font-size: 17px;
+    padding-top: 10px;
+  }
+
+  p {
+    color: #727272;
+    font-size: 14px;
+    line-height: 22px;
+    margin: 9px auto;
+    font-family: "CeraPro-Regular";
+  }
+}
+
+.botton-email {
+  width: 354px;
+  height: 220px;
+  align-content: center;
+
+  h3 {
+    color: #3D3D3D;
+    font-size: 18px;
+    line-height: 16px;
+    padding-bottom: 25px;
+    font-family: "CeraPro-Bold";
+    margin-left: 3px;
+  }
+
+  p {
+    font-size: 13px;
+    color: #727272;
+    padding-top: 18px;
+    line-height: 22px;
+  }
+}
+
+.blog-email {
+  input {
+    position: relative;
+    width: 265px;
+    height: 40px;
+    padding: 12px 11px 12px 11px;
+    color: #ACACAC;
+    font-family: "CeraPro-Regular";
+    background-color: #FFFFFF;
+    border: none;
+  }
+
+  button {
+    position: absolute;
+    width: 85px;
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid #8f8f8f;
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    transition: 0.3s ease;
+    font-family: "CeraPro-Regular";
+    &:hover {
+      background-color: #46a358;
+      transform: scale(1.1);
+      color: white;
+      font-family: "CeraPro-Bold";
     }
+  }
+}
+
+.gradient {
+  display: flex;
+  max-width: 1200px;
+  margin: -85px auto;
+  height: 88px;
+  background: linear-gradient(to right, #EDF6EF, #52C368);
+  align-items: center;
+}
+
+.svg-icon {
+  display: flex;
+  margin: 0 auto;
+  gap: 9px;
+
+  p {
+    color: #3D3D3D;
+    font-size: 16px;
+    font-family: "CeraPro-Regular";
+    line-height: 22px;
+  }
+}
+
+.container-footer {
+  display: flex;
+  max-width: 1200px;
+  height: 236px;
+  margin: 85px auto;
+  background-color: #F8F8F8;
+  gap: 79px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    width: 137px;
+    height: 174px;
+    /*gap: 8px;*/
+    margin: 33px 25px 29px 25px;
+
+  h3 {
+    color: #3D3D3D;
+    font-size: 18px;
+    line-height: 16px;
+    font-family: "CeraPro-Bold";
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: #3D3D3D;
+    font-size: 14px;
+    line-height: 30px;
+    font-family: "CeraPro-Regular";
+    transition: 0.3s ease;
+
+    &:hover {
+      color: #46a358;
+    }
+  }
+}
+
+.footer-icon {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 224px;
+  height: 154px;
+
+  .social {
+    position: relative;
+    margin-top: 23px;
+    left: 17px;
+    top: 8px;
+
+
+    img {
+      position: relative;
+      width: 30px;
+      height: 30px;
+      margin-left: 6px;
+      bottom: 3px;
+    }
+    h3 {
+      margin-left: 5px;
+      margin-bottom: 20px;
+      color: #3D3D3D;
+      font-family: "CeraPro-Bold";
+    }
+  }
+}
+
+.accept {
+  position: absolute;
+  width: 224px;
+  height: 26px;
+  margin-left: 22px;
+  top: 77px;
+  h3 {
+    margin-top: 52px;
+    margin-bottom: 10px;
+    color: #3D3D3D;
+    font-family: "CeraPro-Bold";
+  }
+}
+
+.ending {
+  text-align: center;
+  position: relative;
+  bottom: 79px;
+  p {
+    color: #3D3D3D;
+    font-size: 14px;
+    line-height: 30px;
+    font-family: "CeraPro-Regular";
+  }
 }
