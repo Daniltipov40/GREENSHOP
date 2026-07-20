@@ -59,6 +59,7 @@
     li {
       background-color: #edf6ee;
       padding: 7px 14px 8px;
+      transition: 0.3s ease;
 
       &:hover {
         background-color: #1a712a;
@@ -147,13 +148,8 @@
 }
 
 .lucky {
-  position: static;
-
-  img {
-    width: 507px;
-    height: 450px;
-    margin-right: 100px;
-  }
+  position: relative;
+  right: 93px;
 }
 
 p {
@@ -654,10 +650,9 @@ p {
 
   .social {
     position: relative;
-    margin-top: 23px;
     left: 17px;
-    top: 8px;
-
+    top: 22px;
+    margin-top: 1px;
 
     img {
       position: relative;
@@ -665,6 +660,10 @@ p {
       height: 30px;
       margin-left: 6px;
       bottom: 3px;
+      transition: 0.3s ease;
+      &:hover {
+        transform: scale(1.1);
+      }
     }
     h3 {
       margin-left: 5px;
