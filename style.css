@@ -8,42 +8,79 @@
   list-style: none;
 }
 
-
 body.loader .loading:after {
-  content:'';
+  content: "";
   position: fixed;
   left: 50%;
   right: 50%;
   top: 50%;
   width: 70px;
   height: 26px;
-  background: #3FD97F;
-  --c:no-repeat linear-gradient(#000 0 0);
-  --s:18px 18px;
+  background: #3fd97f;
+  --c: no-repeat linear-gradient(#000 0 0);
+  --s: 18px 18px;
   -webkit-mask:
-          var(--c) left  4px top 50%,
-          var(--c) center,
-          var(--c) right 4px top 50%,
-          linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;
-  mask-composite:exclude;
+    var(--c) left 4px top 50%,
+    var(--c) center,
+    var(--c) right 4px top 50%,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
   animation: l2 1.5s infinite;
 }
 
 body.loader .loading {
-  background: #EDF6EF;
+  background: #edf6ef;
   position: fixed;
   inset: 0;
   z-index: 1;
 }
 @keyframes l2 {
-  0%    {-webkit-mask-size:0    0  ,0    0  ,0    0  ,auto}
-  16.67%{-webkit-mask-size:var(--s),0    0  ,0    0  ,auto}
-  33.33%{-webkit-mask-size:var(--s),var(--s),0    0  ,auto}
-  50%   {-webkit-mask-size:var(--s),var(--s),var(--s),auto}
-  66.67%{-webkit-mask-size:0    0  ,var(--s),var(--s),auto}
-  83.33%{-webkit-mask-size:0    0  ,0    0  ,var(--s),auto}
-  100%  {-webkit-mask-size:0    0  ,0    0  ,0    0  ,auto}
+  0% {
+    -webkit-mask-size:
+      0 0,
+      0 0,
+      0 0,
+      auto;
+  }
+  16.67% {
+    -webkit-mask-size:
+      var(--s),
+      0 0,
+      0 0,
+      auto;
+  }
+  33.33% {
+    -webkit-mask-size:
+      var(--s),
+      var(--s),
+      0 0,
+      auto;
+  }
+  50% {
+    -webkit-mask-size: var(--s), var(--s), var(--s), auto;
+  }
+  66.67% {
+    -webkit-mask-size:
+      0 0,
+      var(--s),
+      var(--s),
+      auto;
+  }
+  83.33% {
+    -webkit-mask-size:
+      0 0,
+      0 0,
+      var(--s),
+      auto;
+  }
+  100% {
+    -webkit-mask-size:
+      0 0,
+      0 0,
+      0 0,
+      auto;
+  }
 }
 
 .container {
@@ -537,20 +574,19 @@ p {
   }
 }
 
-
 .svg-picture {
-    display: flex;
-    width: 1140px;
-    margin: 91px auto;
-    gap: 62px;
-    background-color: #FBFBFB;
+  display: flex;
+  width: 1140px;
+  margin: 91px auto;
+  gap: 62px;
+  background-color: #fbfbfb;
 }
 
 .cards-svg {
   width: 204px;
   height: 202px;
   h3 {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-family: "CeraPro-Medium";
     font-size: 17px;
     padding-top: 10px;
@@ -571,7 +607,7 @@ p {
   align-content: center;
 
   h3 {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-size: 18px;
     line-height: 16px;
     padding-bottom: 25px;
@@ -593,9 +629,9 @@ p {
     width: 265px;
     height: 40px;
     padding: 12px 11px 12px 11px;
-    color: #ACACAC;
+    color: #acacac;
     font-family: "CeraPro-Regular";
-    background-color: #FFFFFF;
+    background-color: #ffffff;
     border: none;
   }
 
@@ -624,7 +660,7 @@ p {
   max-width: 1200px;
   margin: -85px auto;
   height: 88px;
-  background: linear-gradient(to right, #EDF6EF, #52C368);
+  background: linear-gradient(to right, #edf6ef, #52c368);
   align-items: center;
 }
 
@@ -634,7 +670,7 @@ p {
   gap: 9px;
 
   p {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-size: 16px;
     font-family: "CeraPro-Regular";
     line-height: 22px;
@@ -646,20 +682,20 @@ p {
   max-width: 1200px;
   height: 236px;
   margin: 85px auto;
-  background-color: #F8F8F8;
+  background-color: #f8f8f8;
   gap: 79px;
 }
 
 .footer-links {
-    display: flex;
-    flex-direction: column;
-    width: 137px;
-    height: 174px;
-    /*gap: 8px;*/
-    margin: 33px 25px 29px 25px;
+  display: flex;
+  flex-direction: column;
+  width: 137px;
+  height: 174px;
+  /*gap: 8px;*/
+  margin: 33px 25px 29px 25px;
 
   h3 {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-size: 18px;
     line-height: 16px;
     font-family: "CeraPro-Bold";
@@ -667,7 +703,7 @@ p {
   }
 
   a {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-size: 14px;
     line-height: 30px;
     font-family: "CeraPro-Regular";
@@ -706,7 +742,7 @@ p {
     h3 {
       margin-left: 5px;
       margin-bottom: 20px;
-      color: #3D3D3D;
+      color: #3d3d3d;
       font-family: "CeraPro-Bold";
     }
   }
@@ -721,7 +757,7 @@ p {
   h3 {
     margin-top: 52px;
     margin-bottom: 10px;
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-family: "CeraPro-Bold";
   }
 }
@@ -731,7 +767,7 @@ p {
   position: relative;
   bottom: 79px;
   p {
-    color: #3D3D3D;
+    color: #3d3d3d;
     font-size: 14px;
     line-height: 30px;
     font-family: "CeraPro-Regular";

@@ -1,64 +1,68 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Зовнішні стилі</title>
     <link rel="stylesheet" href="./styles.css">
     <link rel="stylesheet" href="./normalize.css">
 </head>
+
 <body>
-<div class="loading"></div>
-<header>
-    <h1>Login | <span>Register</span> </h1>
-</header>
-<main>
-    <section class="vstup">
-        <p>Enter your email and password to register.</p>
-    </section>
-
-    <form action="#">
-        <input class="test" type="text"  name="Username" placeholder="Username" required>
-        <input class="test" type="email" name="email" placeholder="Enter your email" required>
-        <input class="test" type="password" name="password" placeholder="Password" required>
-        <input class="test" type="password" name="confirm" placeholder="Confirm your password" required>
-
-        <div class="checkbox-wrapper-4">
-            <input class="inp-cbx" id="morning" type="checkbox"/>
-            <label class="cbx" for="morning"><span>
-<svg width="12px" height="10px">
-<use xlink:href="#check-4"></use>
-</svg></span><span style="font-family: 'CeraPro-Regular';">I have read and agree to the<br> Terms of the Offer (purchase and sale)and consent</br> to the processing of my personal data.</span></label>
-            <svg class="inline-svg">
-                <symbol id="check-4" viewbox="0 0 12 10">
-                    <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
-                </symbol>
-            </svg>
-        </div>
-        <section class="click-register">
-            <button type="submit">Register</button>
+    <div class="loading"></div>
+    <header>
+        <h1>Login | <span>Register</span> </h1>
+    </header>
+    <main>
+        <section class="vstup">
+            <p>Enter your email and password to register.</p>
         </section>
-        <div class="container">
-            <p class="url-text plus">Or register with</p>
-        </div>
 
+        <form action="#">
+            <input class="test" type="text" name="Username" placeholder="Username" required>
+            <input class="test" type="email" name="email" placeholder="Enter your email" required>
+            <input class="test" type="password" name="password" placeholder="Password" required>
+            <input class="test" type="password" name="confirm" placeholder="Confirm your password" required>
 
+            <div class="checkbox-wrapper-4">
+                <input class="inp-cbx" id="morning" type="checkbox" />
+                <label class="cbx" for="morning"><span>
+                        <svg width="12px" height="10px">
+                            <use xlink:href="#check-4"></use>
+                        </svg></span><span style="font-family: 'CeraPro-Regular';">I have read and agree to the<br>
+                        Terms of the Offer (purchase and sale)and consent</br> to the processing of my personal
+                        data.</span></label>
+                <svg class="inline-svg">
+                    <symbol id="check-4" viewbox="0 0 12 10">
+                        <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+                    </symbol>
+                </svg>
+            </div>
+            <section class="click-register">
+                <button type="submit">Register</button>
+            </section>
+            <div class="container">
+                <p class="url-text plus">Or register with</p>
+            </div>
 
-        <footer>
-            <a class="url-gmail" href="https://workspace.google.com/intl/uk/gmail/" target="_blank">Continue with Google</a>
-            <a class="url-icloud" href="https://www.icloud.com/" target="_blank">Continue with Apple</a>
-        </footer>
-    </form>
-</main>
+            <footer>
+                <a class="url-gmail" href="https://workspace.google.com/intl/uk/gmail/" target="_blank">Continue with
+                    Google</a>
+                <a class="url-icloud" href="https://www.icloud.com/" target="_blank">Continue with Apple</a>
+            </footer>
+        </form>
+    </main>
 
-<script>
-    document.querySelector('body').classList.add('loader')
+    <script>
+        document.querySelector('body').classList.add('loader')
 
-    setTimeout(function () {
-        document.querySelector('body').classList.remove('loader')
-    }, 3000)
-</script>
+        setTimeout(function () {
+            document.querySelector('body').classList.remove('loader')
+        }, 3000)
+    </script>
 </body>
+
 </html>
