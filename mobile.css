@@ -1,0 +1,424 @@
+
+/* @media screen and (max-width: 1200px) {
+    body {
+        background: blue;
+    }
+}
+
+@media screen and (max-width: 998px) {
+    body {
+        background: #36c963;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background: #918d2b;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    body {
+        background: #f51b1b;
+    }
+} */
+
+@media screen and (max-width: 1024px) {
+    body {
+        /*overflow-x: hidden;*/
+    }
+
+    .container {
+        justify-content: center;
+        gap: 88px;
+    }
+
+    .coonttainer {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .text-wlc {
+        margin-right: 10%;
+        text-align: center;
+        h1 {
+            font-size: 90px ;
+            line-height: 80px;
+        }
+
+        h2 {
+            font-size: 22px;
+            text-align: center;
+            margin-bottom: 20px;
+            margin-right: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            padding-top: 5px;
+        }
+    }
+
+    .btn-shop {
+        margin-left: 38%;
+    }
+
+    .lucky {
+        margin-left: 20%;
+    }
+
+    .categories {
+        margin-left: 4%;
+        font-size: 25px;
+    }
+
+    .navbar {
+        font-size: 23px;
+        /*margin: 0 auto;*/
+        margin-left: 20%;
+        text-align: center;
+
+        p {
+            font-size: 18px;
+            margin-right: 1%;
+        }
+    }
+
+    .cards {
+        margin-right: 2%;
+        bottom: 90px;
+        width: 209px;
+
+        svg {
+            position: relative;
+            right: 33px;
+        }
+    }
+
+    .number {
+        position: relative;
+        justify-content: end;
+        right: 70px;
+    }
+
+    .supersale {
+           display: none;
+    }
+
+    .containerlot {
+        margin-bottom: 290px;
+    }
+
+    .container-flexbox {
+        img {
+            width: 200px;
+            height: auto;
+        }
+
+        .flex-direct {
+            margin-right: 103px;
+        }
+    }
+
+    .blogs-card {
+        width: 242px;
+        height: fit-content;
+
+        h3 {
+            font-size: 24px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 13px;
+            text-align: center;
+        }
+
+        a {
+            margin: 0 auto;
+        }
+    }
+
+    .cards-svg {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        position: relative;
+        left: 13%;
+    }
+
+    .botton-email {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        margin-top: 215px;
+        right: 40%;
+
+        p {
+            text-align: center;
+        }
+    }
+
+    .gradient {
+        position: relative;
+        min-width: 1024px;
+    }
+    
+    .cards-footer {
+        text-align: center;
+        position: relative;
+        left: 15%;
+    }
+
+    .footer-icon {
+        position: absolute;
+        right: 40%;
+        margin: 210px auto;
+    }
+
+    .container-footer {
+        text-align: center;
+      height: 414px;
+
+        .accept {
+            h3 {
+                position: relative;
+                right: 3%;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .lgn {
+        background-image: none;
+    }
+
+    .btn-shop {
+        margin: 20px auto;
+    }
+
+    .lucky {
+        margin-left: 30%;
+    }
+
+    .categories {
+        display: none;
+    }
+
+    .container-shop {
+        position: relative;
+        margin-top: 200px;
+        right: 15%;
+    }
+
+    .navbar {
+        gap: 30px;
+        text-align: center;
+        margin-right: 36%;
+    }
+
+    .number {
+        right: 0;
+    }
+
+    .container-flexbox{
+        display: flex;
+        flex-direction: column-reverse;
+        img {
+            width: 44%;
+            height: auto;
+        }
+    }
+
+    .flex-direct {
+        position: relative;
+        text-align: right;
+        align-items: flex-end;
+        left: 40%;
+    }
+
+    .text-center {
+        left: 1%;
+        position: relative;
+    }
+
+    .blog-container {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        right: 34%;
+        row-gap: 20px;
+    }
+
+    .blogs-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .svg-picture  {
+        position: relative;
+        right: 16%;
+    }
+
+    .gradient {
+        min-width: 250px;
+        position: relative;
+        left: 1%;
+        right: 1%;
+    }
+
+    .svg-icon {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards-footer {
+        position: relative;
+        margin-right: -13%;
+    }
+}
+
+@media screen and (max-width: 390px) {
+    .menu {
+        display: none;
+    }
+
+    .coonttainer {
+        position: relative;
+        right: 8%;
+    }
+
+    .text-wlc {
+        h2 {
+            position: relative;
+            left: 4%;
+        }
+    }
+
+    .lucky {
+       position: relative;
+        left: -3.5%;
+    }
+
+    .navbar {
+        position: relative;
+        left: 8%;
+        text-align: center;
+       p {
+           display: none;
+       }
+    }
+
+    .container-shop {
+        position: relative;
+        right: 50%;
+    }
+    
+    .number {
+        position: relative;
+        left: 40%;
+        p {
+            width: 35px;
+            height: 35px;
+        }
+    }
+
+    .container-flexbox {
+        display: flex;
+        img {
+            width: 29%;
+            height: auto;
+        }
+    }
+    .flex-direct {
+        position: absolute;
+        h2 {
+            font-size: 20px;
+        }
+    }
+
+    .text-center {
+        left: 1%;
+        text-align: center;
+
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .blog-container {
+        position: relative;
+        right: 18%;
+    }
+
+    .svg-picture {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .blogs-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .botton-email {
+        position: relative;
+        right: -7%;
+        bottom: 173px;
+    }
+
+    .gradient {
+        display: grid;
+        width: 500px;
+        height: 316px;
+    }
+
+    .svg-icon {
+        display: flex;
+        position: relative;
+        right: 10%;
+    }
+
+    .container-footer {
+        display: flex;
+        flex-direction: column;
+        height: 886px;
+    }
+
+    .cards-footer {
+        position: relative;
+        left: 0;
+        display: flex;
+        margin: -46px auto;
+        top: 50px;
+    }
+
+    .footer-icon {
+        position: relative;
+        margin: 0 auto;
+        left: -18px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .text-wlc {
+        margin-left: 352px;
+    }
+
+    .lucky {
+        margin-right: 233px;
+    }
+}

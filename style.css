@@ -220,6 +220,11 @@ body.loader .loading {
       color: #46a358;
     }
   }
+
+  p {
+    font-size: 14px;
+    line-height: 24px;
+  }
 }
 
 .lucky {
